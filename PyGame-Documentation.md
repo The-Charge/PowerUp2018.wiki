@@ -6,8 +6,7 @@ WIP
 **Sending Paths to the RoboRio**
 To upload the paths to the RoboRio over the network, we will need a 3rd party program called FileZilla.
 Here is the setup executable:
-filezilla-project.org/download
-
+[FileZilla Download](https://download.filezilla-project.org/client/FileZilla_3.31.0_win64-setup_bundled.exe)
 
 
 
