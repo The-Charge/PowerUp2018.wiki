@@ -134,5 +134,11 @@ Here is the setup executable:
 2. Navigate to the correct folder:
       * Navigate to home\lvuser using the menu on the right
 <a href="https://ibb.co/dcdUq7"><img src="https://preview.ibb.co/gT7NA7/3.png" alt="3" border="10"></a>
+3. Delete the old text files (You may skip this step if no text files exist):
+     * Select the four text files
+     * Right click and press delete
+     * Click yes
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/nty7cn/4.png" alt="4" border="10"></a>
-
+4. Upload the new text files:
+     * Drag the files from a folder on your computer to the home\lvuser folder
+     * Click the disconnect button near the top.
