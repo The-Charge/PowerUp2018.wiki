@@ -124,9 +124,10 @@ Here is the setup executable:
 [FileZilla Download](https://download.filezilla-project.org/client/FileZilla_3.31.0_win64-setup_bundled.exe)
 -------------------------------
 1. Connecting to the Robot 
-![](https://1drv.ms/u/s!AsUwhaYC8UFx-waKiT5UsjXh9nIv)
-![](https://1drv.ms/u/s!AsUwhaYC8UFx-whwMYh5W91u6sz6)
+![](https://ibb.co/jQpDHn)
+![](https://ibb.co/ejXYHn)
 2. Deleting the old text files.
-![](https://1drv.ms/u/s!AsUwhaYC8UFx-wlOsGD3CjhosOg3)
+![](https://ibb.co/dcdUq7)
 3. Uploading new text files.
-![](https://h7mvsq.dm.files.1drv.com/y4pVGcGP6-rNSt9a4wMW8Scf-3LUzKdBAVt8n9Udc-4AwoCI0fxJmg_2fVmpxWPivGmGa2SZKk2SYMHB_dtnAz-Ur_5mtozm24fMd7nv8eaFzXawlhx6AzCKE7CYwc1BpbXM5PXWHMgEre3YocpOANKptX6pR65eY3SXRcdHKKrA9sgKgaa577fbpUlmZNNeXoe2V6QF9GqI4q-fM-fhFYxCA/5.PNG?psid=1)
+![](https://ibb.co/j3DvV7)
+![](https://ibb.co/mFAaV7)
