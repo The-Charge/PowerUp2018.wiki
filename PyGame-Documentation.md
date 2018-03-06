@@ -119,11 +119,19 @@ SAMPLE RUN - left switch and move forward
 	Robot turns 90deg right (to 0 deg absolute) and moves forward to cursor position
 
 **Sending Paths to the RoboRio**
+
 To upload the paths to the RoboRio over the network, we will need a 3rd party program called FileZilla.
 Here is the setup executable:
 [FileZilla Download](https://download.filezilla-project.org/client/FileZilla_3.31.0_win64-setup_bundled.exe)
 -------------------------------
-<a href="https://ibb.co/jQpDHn"><img src="https://preview.ibb.co/h6wtHn/1.png" alt="1" border="0"></a>
-<a href="https://ibb.co/dcdUq7"><img src="https://preview.ibb.co/gT7NA7/3.png" alt="3" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/nty7cn/4.png" alt="4" border="0"></a>
+1. Connect to the Robot Rio:
+      Enter the mDNS name (roboRIO-2619-frc.local) in the "Host" box
+      Enter "lvuser" in the Username box (this is the account your program runs under)
+      Leave the Password box blank
+      Enter "22" in the port box (the SFTP default port)
+      Click Quickconnect
+<a href="https://ibb.co/jQpDHn"><img src="https://preview.ibb.co/h6wtHn/1.png" alt="1" border="10"></a>
+2. Navigate to the correct folder:
+<a href="https://ibb.co/dcdUq7"><img src="https://preview.ibb.co/gT7NA7/3.png" alt="3" border="10"></a>
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/nty7cn/4.png" alt="4" border="10"></a>
 
