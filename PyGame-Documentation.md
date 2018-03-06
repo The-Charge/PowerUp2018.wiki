@@ -98,24 +98,43 @@ a cube in the switch or scale.
 SAMPLE RUN - left switch and move forward
 
 *click on field below alliance switch
+
 	Places robot on starting line facing the switch
+
 *SWITCH
+
 	Robot raises elevator to switch position
+
 *click close to the switch
+
 	Robot moves forward to area near switch
+
 *D.T.C.
+
 	Robot moves forward until it hits the switch
+
 *DROP
+
 	Robot drops cube into switch
+
 *REVERSE
+
 	Toggle reverse mode on
+
 *click on field behind robot
+
 	Robot backs up to cursor position
+
 *REVERSE
+
 	Toggle reverse mode off
+
 *click on field to left of robot
+
 	Robot turns 90deg left and moves forward to cursor position
+
 *click far end of field
+
 	Robot turns 90deg right (to 0 deg absolute) and moves forward to cursor position
 
 **Sending Paths to the RoboRio**
