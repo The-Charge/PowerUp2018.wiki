@@ -142,3 +142,4 @@ Here is the setup executable:
 4. Upload the new text files:
      * Drag the files from a folder on your computer to the home\lvuser folder
      * Click the disconnect button near the top.
+This button ---> <a href="https://imgbb.com/"><img src="https://image.ibb.co/b7cfV7/egh.png" alt="egh" border="0"></a>
