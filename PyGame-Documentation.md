@@ -8,5 +8,10 @@ To upload the paths to the RoboRio over the network, we will need a 3rd party pr
 Here is the setup executable:
 [FileZilla Download](https://download.filezilla-project.org/client/FileZilla_3.31.0_win64-setup_bundled.exe)
 
+1. Connecting to the Robot 
+
+2. Deleting the old text files.
+
+3. Uploading new text files.
 
 
