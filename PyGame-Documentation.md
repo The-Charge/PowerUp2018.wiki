@@ -129,4 +129,4 @@ Here is the setup executable:
 2. Deleting the old text files.
 ![](https://1drv.ms/u/s!AsUwhaYC8UFx-wlOsGD3CjhosOg3)
 3. Uploading new text files.
-![](https://1drv.ms/u/s!AsUwhaYC8UFx-wruBICQgy_46zxe)
+![](https://h7mvsq.dm.files.1drv.com/y4pVGcGP6-rNSt9a4wMW8Scf-3LUzKdBAVt8n9Udc-4AwoCI0fxJmg_2fVmpxWPivGmGa2SZKk2SYMHB_dtnAz-Ur_5mtozm24fMd7nv8eaFzXawlhx6AzCKE7CYwc1BpbXM5PXWHMgEre3YocpOANKptX6pR65eY3SXRcdHKKrA9sgKgaa577fbpUlmZNNeXoe2V6QF9GqI4q-fM-fhFYxCA/5.PNG?psid=1)
