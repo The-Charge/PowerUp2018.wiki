@@ -78,7 +78,7 @@ Raises the elevator in position to drop a cube into the SCALE.
 
 ----------------------------------
 >Note about SWITCH and SCALE:
-Elevator position commands are done "in parallel". This means it will execute at the same time as the one that command
+Elevator position commands are done "in parallel". This means it will execute at the same time as the command
 after it. Ideally, the elevator should be raised while moving forward, so when drawing the path, make sure
 you click SWITCH or SCALE before moving the robot into position.
 ----------------------------------
