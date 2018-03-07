@@ -47,6 +47,7 @@ TO ALL
 
 TO ALL will copy the current path to all other paths.
 >Don't accidentally click this if you don't want to
+>If you want to clear all paths, it's recommended that you delete everything you can in one path down to the initial position, click TO ALL make all paths only have the initial position, then delete once more
 
 -----------------
 EXPORT
