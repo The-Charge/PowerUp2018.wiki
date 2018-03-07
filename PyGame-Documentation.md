@@ -2,7 +2,8 @@ The 2018 Power Up pygame can be used to create entirly custom auton paths to wri
 
 **Using Pygame**
 Install Python: [Python Download](https://www.python.org/ftp/python/3.6.4/python-3.6.4.exe)
-Install the pygame library:
+
+**Install the pygame library:**
 * Click the windows button - search for "cmd"
 * Right click and select "Run as administrator"
 * Type "pip install pygame"
