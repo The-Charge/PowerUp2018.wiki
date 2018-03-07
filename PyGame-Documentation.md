@@ -1,6 +1,7 @@
 The 2018 Power Up pygame can be used to create entirly custom auton paths to write to the robot. This wiki page will describe: how to use pygame to create a custom auton paths, and how to send the paths to the robot.
 
 **Using Pygame**
+Install Python: [Python Download](https://www.python.org/ftp/python/3.6.4/python-3.6.4.exe)
 Instructions for PowerUpBot2018 Auton Tool (aka pygame)
 
 Since the positions of the alliance's switch and scales are randomized at the start of the match,
